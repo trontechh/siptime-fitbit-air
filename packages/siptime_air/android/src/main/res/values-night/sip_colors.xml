@@ -1,0 +1,9 @@
+<resources>
+    <color name="sip_accent">#78E8FF</color>
+    <color name="sip_fill">#5DE4FF</color>
+    <color name="sip_track">#38A4D1DA</color>
+    <color name="sip_action_start">#B3F5FF</color>
+    <color name="sip_action_end">#5ADCF8</color>
+    <color name="sip_quiet">#0FE5FCFF</color>
+    <color name="sip_border">#629DBCC5</color>
+</resources>

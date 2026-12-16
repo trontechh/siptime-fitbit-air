@@ -1,0 +1,25 @@
+name: siptime_air
+description: Local Flutter plugin for timed hydration cues on Fitbit Air.
+version: 0.4.0
+publish_to: none
+repository: https://github.com/trontechh/siptime-fitbit-air/tree/main/packages/siptime_air
+environment:
+  sdk: ^3.12.2
+  flutter: '>=3.44.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  assets:
+    - notices.txt
+  plugin:
+    platforms:
+      android:
+        package: app.siptime.siptime_air
+        pluginClass: SiptimeAirPlugin
+      ios:
+        pluginClass: SiptimeAirPlugin
